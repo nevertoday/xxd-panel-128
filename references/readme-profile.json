@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 128｜Enamel Medallion Travel: compresses the key subject of a photo into a round enamel medallion like a travel souvenir badge, with a metal rim, coloured cloisonné-style fills, soft highlights and shallow bas-relief layers holding a miniature scene, placed in a large off-white or ivory field with refined serif titles, small notes or numbers like a minimalist travel poster, in 2–4 softened colours from the photo. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-128 or asks for enamel pin, cloisonné, medallion badge or minimalist travel poster images from a photo.",
-  "short_description": "珐琅徽章旅行志：把照片压进一枚圆形珐琅纪念章，配优雅衬线字做成极简旅行海报",
+  "short_description": "金边圆章·掐丝填釉·领口小胸针：把照片压进一枚圆形珐琅纪念章，配优雅衬线字做成极简旅行海报",
   "zh-CN": {
-    "name": "珐琅徽章旅行志",
+    "name": "金边圆章·掐丝填釉·领口小胸针",
+    "old_name": "珐琅徽章旅行志",
+    "open": "指尖摸上去，先碰到微凸的金边，里面是冰凉的彩釉。街角和风景，就这么压进了圆章里。",
+    "points": [
+      {
+        "title": "硬釉里的浪还在拍岸",
+        "text": "海边灯塔那张，海面成了硬彩釉，浪边的金丝却弯出起伏，高光又点在浪尖上。圆章里的釉早就烧硬了，浪花还是像在往岸上拍。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "换了冷底还是那杯",
+        "text": "橙片冰美式那张，木桌和电脑换成了藏青底和咖啡叶。背景全换了，一眼还是桌边那杯冷饮：深蓝底反倒衬亮了分瓣橙片和褐黄分层。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "做立体徽章，别写「3D 模型」，那样画出来像塑料。换成「金属包边」加「浅浮雕」，只要微微凸起。再用细金丝圈出色块填亮釉，层次就收住了。",
+    "trick_prompt": "米白纸面放一枚金属包边圆形珐琅章，细金丝隔色填亮釉，做出浅浮雕层次；外围留大片空白，配细衬线短标题。",
+    "when": "色彩分明、轮廓好认的照片都合拍：海边灯塔、街角小店，或桌上冰饮。",
     "tagline": "把照片压进一枚圆形珐琅纪念章，配几行优雅衬线字，像一张极简旅行海报。",
     "look": "照片被压缩进一枚圆形徽章：金属包边、彩色填釉、轻微高光和浅浮雕层次，像七宝烧或景泰蓝纪念章，里面是只留下关键元素的微缩场景。徽章放在大片米白或浅象牙色空场中，居中或稍稍偏开。颜色从照片里取 2–4 种，提亮整理成柔和的珐琅色。旁边配细致的衬线标题、小字注释或编号，排版安静，像旅行海报。",
     "traits": [
