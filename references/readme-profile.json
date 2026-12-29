@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 128｜Enamel Medallion Travel: compresses the key subject of a photo into a round enamel medallion like a travel souvenir badge, with a metal rim, coloured cloisonné-style fills, soft highlights and shallow bas-relief layers holding a miniature scene, placed in a large off-white or ivory field with refined serif titles, small notes or numbers like a minimalist travel poster, in 2–4 softened colours from the photo. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-128 or asks for enamel pin, cloisonné, medallion badge or minimalist travel poster images from a photo.",
+  "skill_description": "XXD Panel 128｜Gold-Edged Medallion · Cloisonné Enamel · Lapel Pin: compresses the key subject of a photo into a round enamel medallion like a travel souvenir badge, with a metal rim, coloured cloisonné-style fills, soft highlights and shallow bas-relief layers holding a miniature scene, placed in a large off-white or ivory field with refined serif titles, small notes or numbers like a minimalist travel poster, in 2–4 softened colours from the photo. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-128 or asks for enamel pin, cloisonné, medallion badge or minimalist travel poster images from a photo. Formerly Enamel Medallion Travel.",
   "short_description": "金边圆章·掐丝填釉·领口小胸针：把照片压进一枚圆形珐琅纪念章，配优雅衬线字做成极简旅行海报",
   "zh-CN": {
     "name": "金边圆章·掐丝填釉·领口小胸针",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Enamel Medallion Travel",
+    "name": "Gold-Edged Medallion · Cloisonné Enamel · Lapel Pin",
+    "old_name": "Enamel Medallion Travel",
+    "open": "Your fingertip meets a slightly raised gold rim first, then the cool enamel inside. A street corner or a whole landscape, pressed into a little round badge.",
+    "points": [
+      {
+        "title": "Waves still break in hard enamel",
+        "text": "The seaside lighthouse image turns the sea into hard, glossy enamel. Gold wire bends along the wave edges, and little highlights land on the crests. The enamel in the medallion has long since hardened in the kiln, but the surf still looks ready to roll onto shore.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "Same iced coffee, cooler backdrop",
+        "text": "The iced coffee with an orange slice swaps its wooden table and computer for a navy ground and coffee leaves. The background is completely different, yet it still reads at a glance as the same iced drink. The deep blue makes the orange segments and amber-brown layers stand out.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "For a dimensional badge, skip “3D model”; that often makes the result look like plastic. Ask for “metal edging” and “shallow relief” so it rises just a little. Then use fine gold wire to separate the colour areas and fill them with bright enamel. That keeps the layers tidy.",
+    "trick_prompt": "A round enamel badge with a metal rim on an ivory surface, fine gold wire separating the colour areas filled with bright enamel, shallow relief; generous blank space around it, with a short title in a fine serif font.",
+    "when": "Works well with photos that have clear colours and easy-to-read outlines: a lighthouse by the sea, a little shop on a street corner, or an iced drink on a table.",
     "tagline": "Presses your photo into a round enamel souvenir medallion with a few elegant serif lines, like a minimalist travel poster.",
     "look": "The photo is compressed into a round badge: a metal rim, coloured enamel fills, soft highlights and shallow relief layers, like a cloisonné souvenir medal, holding a miniature scene that keeps only the key elements. The medallion sits in a wide off-white or pale ivory field, centred or slightly off-centre. Two to four colours from the photo are brightened into soft enamel tones. Beside it go a fine serif title, small notes or a number, laid out quietly like a travel poster.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "七宝メダルの旅",
-    "tagline": "写真を丸い七宝焼きの記念メダルに収め、上品なセリフ体を添えてミニマルな旅のポスターにします。",
+    "name": "金縁の円章・有線七宝・襟元の小さなピン",
+    "old_name": "七宝メダルの旅",
+    "open": "指先でなぞると、まず少し盛り上がった金縁に当たり、その内側にはひんやりした色釉の面が広がっています。街角や風景が、そのまま円形のバッジの中にぎゅっと収まっています。",
+    "points": [
+      {
+        "title": "硬い釉薬に波の動き",
+        "text": "海辺の灯台の絵では、海面は、焼き固めた色釉のような質感で描かれています。波の縁を走る金線がうねりを描き、波頭にはハイライトが添えられています。円形のバッジの釉薬はもう焼き固められているのに、波しぶきはまだ岸へ打ち寄せているようです。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "冷たい背景でも、あの一杯",
+        "text": "オレンジの輪切りをのせたアイスアメリカーノの絵では、木のテーブルとパソコンが、濃紺の背景とコーヒーの葉に置き換わっています。背景はすっかり変わっても、テーブル脇の冷たい一杯だとすぐ分かります。深い青が、オレンジの房と、茶色や琥珀色に分かれた層をかえって明るく見せています。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "立体的なバッジを作るときは、「3Dモデル」と書くとプラスチックのように描かれます。「金属の縁取り」と「浅浮彫り」に置き換えて、ほんの少しだけ盛り上げます。細い金線で色面を区切り、明るい釉薬を満たせば、層がすっきりまとまります。",
+    "trick_prompt": "オフホワイトの紙面に、金属で縁取った円形のエナメル章を1枚置く。細い金線で色面を区切り、明るい釉薬を満たして浅浮彫りの層を作る。周囲には広い余白を残し、短い見出しを細いセリフ体で添える。",
+    "when": "色がはっきりしていて、輪郭を見分けやすい写真によく合います。海辺の灯台や街角の小さな店、テーブルのアイスドリンクなどです。",
+    "tagline": "写真を円形のエナメルバッジに収め、上品なセリフ体の文字を数行添えた、ミニマルな旅のポスターのような仕上がりです。",
     "look": "写真を丸いバッジに凝縮します。金属の縁、色とりどりの釉、ほのかなハイライト、浅いレリーフの重なりがあり、七宝焼きの記念メダルのよう。中には要となる要素だけを残したミニチュアの景色が収まります。メダルは生成りや淡いアイボリーの広い空きに、中央かやや外して置かれます。色は写真から 2〜4 色を取り、明るく整えて柔らかな七宝の色にします。そばに繊細なセリフ体のタイトル、小さな注記や番号を静かに配し、旅のポスターのように仕上げます。",
     "traits": [
-      "丸い七宝メダル",
-      "有線七宝の浅浮き彫り",
-      "金属の縁",
-      "ミニチュアの景色",
-      "上品な旅のタイポグラフィ"
+      "円形のエナメルバッジ",
+      "有線七宝による浅浮彫り",
+      "金属の縁取り",
+      "ミニチュアの情景",
+      "上品な文字組み"
     ],
     "good": [
       "名所や象徴的な景色のある旅の写真：塔、橋、雪山、海辺の町",
@@ -85,14 +119,31 @@
     ]
   },
   "ko": {
-    "name": "에나멜 메달 여행",
-    "tagline": "사진을 둥근 에나멜 기념 메달에 담고 우아한 세리프 글자 몇 줄을 더해 미니멀한 여행 포스터로 만듭니다.",
+    "name": "금테 원형 배지 · 유선칠보 · 작은 옷깃 핀",
+    "old_name": "에나멜 메달 여행",
+    "open": "손끝에 먼저 닿는 건 살짝 솟은 금테, 그 안에는 차갑게 빛나는 유약이에요. 거리 모퉁이 풍경이 이렇게 원형 배지 안에 담겨요.",
+    "points": [
+      {
+        "title": "단단한 유약 속에서도 밀려오는 파도",
+        "text": "해변 등대 그림을 보면 바다가 단단한 유색 유약으로 바뀌었어요. 파도 가장자리를 따라 금실이 물결치고, 물결 끝에는 빛이 콕 찍혀 있죠. 배지 속 유약은 벌써 단단히 굳었는데, 파도는 아직도 해안으로 밀려오는 것 같아요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "차가운 색조로 바뀌어도 그대로 그 한 잔",
+        "text": "오렌지 조각을 올린 아이스 아메리카노 그림은 나무 테이블과 노트북 대신 짙은 남색 바탕과 커피 잎을 담았어요. 배경은 완전히 달라졌는데도 테이블 위의 차가운 음료가 단번에 보여요. 짙은 파란색 덕분에 오렌지 조각의 과육과 흰 막이 또렷해지고, 갈색과 노란빛이 겹친 층도 더 환하게 살아나요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "입체 배지를 만들 때 '3D 모델'이라고 쓰면 플라스틱처럼 보일 수 있어요. '금속 테두리'와 '얕은 부조'를 더해 살짝만 솟게 해보세요. 가느다란 금실로 색면을 나누고 밝은 유약을 채우면 층이 단정하게 잡혀요.",
+    "trick_prompt": "미색 종이 바탕에 금속 테두리를 두른 원형 에나멜 배지 1개, 가느다란 금실로 색면을 나누고 밝은 유약을 채워 얕은 부조의 층을 표현, 배지 바깥에 넓은 여백을 두고, 짧은 세리프체 제목",
+    "when": "색이 또렷하고 윤곽을 알아보기 쉬운 사진에 잘 어울려요. 해변 등대나 거리 모퉁이의 작은 가게, 테이블 위 아이스 음료를 담아보세요.",
+    "tagline": "사진을 둥근 에나멜 기념 메달에 담고 우아한 세리프체 몇 줄을 더해, 미니멀한 여행 포스터처럼 완성해요.",
     "look": "사진을 둥근 배지 안에 압축합니다. 금속 테두리, 색을 채운 에나멜, 은은한 하이라이트, 얕은 부조 층이 있어 칠보나 경태람 기념 메달처럼 보이고, 안에는 핵심 요소만 남긴 미니어처 풍경이 들어갑니다. 메달은 넓은 미색이나 연한 상아색 공간 한가운데, 또는 살짝 비켜 놓입니다. 색은 사진에서 2~4가지를 골라 밝게 정리해 부드러운 에나멜 색으로 바꿉니다. 옆에는 섬세한 세리프 제목, 작은 주석이나 번호를 조용히 배치해 여행 포스터처럼 마무리합니다.",
     "traits": [
-      "둥근 에나멜 메달",
-      "칠보 얕은 부조",
+      "둥근 에나멜 기념 메달",
+      "유선칠보 기법 얕은 부조",
       "금속 테두리",
-      "미니어처 풍경",
+      "미니어처 장면",
       "우아한 여행 타이포그래피"
     ],
     "good": [
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "رحلة ميدالية المينا",
-    "tagline": "يضغط صورتك داخل ميدالية تذكارية مستديرة من المينا مع بضعة أسطر بخط مذيّل أنيق، كملصق سفر بسيط.",
+    "name": "شارة دائرية بحافة ذهبية · مينا بأسلاك ذهبية · دبوس ياقة صغير",
+    "old_name": "رحلة ميدالية المينا",
+    "open": "حين تلمس الشارة بأطراف أصابعك، تشعر أولاً بحافتها الذهبية البارزة قليلاً، ثم ببرودة المينا الملوّنة في داخلها. هكذا تنطوي زاوية شارع ومناظر طبيعية داخل شارة دائرية.",
+    "points": [
+      {
+        "title": "الأمواج تواصل ضرب الشاطئ داخل المينا الصلبة",
+        "text": "في مشهد المنارة على الساحل، صار البحر مينا صلبة وملوّنة، لكن السلك الذهبي عند حافة الموج ينحني ليُظهر تموّجه، وتلمع نقاط الضوء على القمم. تصلّبت المينا داخل الشارة بعد حرقها، ومع ذلك تبدو الرغوة كأنها ما زالت تضرب الشاطئ.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "الخلفية باردة، وما زال ذلك الكوب",
+        "text": "في مشهد القهوة الأمريكية المثلجة مع شريحة البرتقال، حلّت خلفية كحلية وأوراق البن محل الطاولة الخشبية والحاسوب. تغيّرت الخلفية كلها، لكنك تتعرّف فوراً إلى كوب المشروب البارد على الطاولة؛ فاللون الأزرق الداكن يُبرز فصوص البرتقال وطبقات القهوة البنية والصفراء.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "لصنع شارة بارزة، لا تكتب «نموذج ثلاثي الأبعاد»؛ فقد تبدو عندئذٍ كأنها بلاستيك. استخدم بدلاً من ذلك «حافة معدنية» مع «نقش بارز قليلاً»، بحيث يكون البروز خفيفاً فقط. ثم حدّد بقع اللون بسلك ذهبي رفيع واملأها بمينا لامعة، لتبدو الطبقات متماسكة.",
+    "trick_prompt": "على ورق بلون العاج، شارة دائرية واحدة من المينا بإطار معدني، يفصل سلك ذهبي رفيع بين الألوان وتُملأ المساحات بمينا لامعة، مع طبقات نقش بارز قليلاً؛ اترك مساحة واسعة بلون الورق حولها، وأضف عنواناً قصيراً بخط ذي زوائد رفيعة.",
+    "when": "تناسب هذه الطريقة الصور ذات الألوان الواضحة والخطوط سهلة التعرّف: منارة على الساحل، أو متجر صغير عند زاوية شارع، أو مشروب مثلج على الطاولة.",
+    "tagline": "تحوّل صورتك إلى ميدالية تذكارية دائرية من المينا، مع بضعة أسطر أنيقة بخط ذي زوائد، كأنها ملصق سفر بسيط.",
     "look": "تُختزل الصورة داخل شارة مستديرة: إطار معدني وحشوات مينا ملوّنة ولمعة خفيفة وطبقات نقش بارز ضحل، كميدالية تذكارية بأسلوب المينا المقسّمة، وفي داخلها مشهد مصغّر لا يحتفظ إلا بالعناصر الأساسية. توضع الميدالية في مساحة واسعة بلون أبيض كريمي أو عاجي فاتح، في الوسط أو مزاحة قليلاً. تُؤخذ من الصورة اثنان إلى أربعة ألوان وتُفتَّح لتصبح درجات مينا ناعمة. وإلى جانبها عنوان رفيع بخط مذيّل وملاحظات صغيرة أو رقم، بتنسيق هادئ كملصق سفر.",
     "traits": [
-      "ميدالية مينا مستديرة",
-      "نقش بارز بالمينا المقسّمة",
-      "إطار معدني",
+      "شارة دائرية من المينا",
+      "مينا بارزة تفصل ألوانها أسلاك ذهبية",
+      "حافة معدنية",
       "مشهد مصغّر",
-      "طباعة سفر أنيقة"
+      "تنسيق طباعي أنيق للسفر"
     ],
     "good": [
       "صور سفر فيها معلم أو منظر مميز: برج، جسر، قمة مثلجة، بلدة ساحلية",

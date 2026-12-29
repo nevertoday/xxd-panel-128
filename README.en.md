@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 128｜Enamel Medallion Travel
+# XXD Panel 128｜Gold-Edged Medallion · Cloisonné Enamel · Lapel Pin
 
 **Presses your photo into a round enamel souvenir medallion with a few elegant serif lines, like a minimalist travel poster.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Your fingertip meets a slightly raised gold rim first, then the cool enamel inside. A street corner or a whole landscape, pressed into a little round badge.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Waves still break in hard enamel"><br><strong>Waves still break in hard enamel</strong><br>The seaside lighthouse image turns the sea into hard, glossy enamel. Gold wire bends along the wave edges, and little highlights land on the crests. The enamel in the medallion has long since hardened in the kiln, but the surf still looks ready to roll onto shore.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Same iced coffee, cooler backdrop"><br><strong>Same iced coffee, cooler backdrop</strong><br>The iced coffee with an orange slice swaps its wooden table and computer for a navy ground and coffee leaves. The background is completely different, yet it still reads at a glance as the same iced drink. The deep blue makes the orange segments and amber-brown layers stand out.</td>
+  </tr>
+</table>
+
+**Steal this trick:** For a dimensional badge, skip “3D model”; that often makes the result look like plastic. Ask for “metal edging” and “shallow relief” so it rises just a little. Then use fine gold wire to separate the colour areas and fill them with bright enamel. That keeps the layers tidy.
+
+Copy this line:
+
+> A round enamel badge with a metal rim on an ivory surface, fine gold wire separating the colour areas filled with bright enamel, shallow relief; generous blank space around it, with a short title in a fine serif font.
+
+**When to use it:** Works well with photos that have clear colours and easy-to-read outlines: a lighthouse by the sea, a little shop on a street corner, or an iced drink on a table.
+
+**Formerly:** Enamel Medallion Travel<br>**Keywords:** Round enamel medallion · Cloisonné bas-relief · Metal rim · Miniature scene · Elegant travel typography
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 128 prompt.
 
-- **What it looks like:** The photo is compressed into a round badge: a metal rim, coloured enamel fills, soft highlights and shallow relief layers, like a cloisonné souvenir medal, holding a miniature scene that keeps only the key elements. The medallion sits in a wide off-white or pale ivory field, centred or slightly off-centre. Two to four colours from the photo are brightened into soft enamel tones. Beside it go a fine serif title, small notes or a number, laid out quietly like a travel poster.
-- **Keywords:** Round enamel medallion · Cloisonné bas-relief · Metal rim · Miniature scene · Elegant travel typography
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
